@@ -1,0 +1,9 @@
+bin/
+solution/
+
+# Local build outputs and datasets
+obj/
+bin/
+traces/
+.DS_Store
+._*
