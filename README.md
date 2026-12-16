@@ -61,3 +61,4 @@ Developed collaboratively in [QbitCloud/CS683-Assignment1](https://github.com/Qb
 - [Parthsinh R. Thakor](https://github.com/PARTH-THAKOR)
 - [Deva](https://github.com/deva-narayana-babu)
 - [Amey Dhoke](https://github.com/AmeyDhoke)
+- [Sumit](https://github.com/sumit-chavan-1)
