@@ -1,4 +1,4 @@
-<h1 align="center">HARDWARE-CONSCIOUS PERFORMANCE ENGINEERING</h1>
+<h1 align="center">CONVOLUTION AND MATRIX OPTIMIZATION</h1>
 
 <p align="center">
   <strong>Parthsinh R. Thakor</strong><br>
